@@ -2,9 +2,11 @@ export const PROFILE = {
   name: "Ramya Bukka",
   firstName: "Ramya",
   lastName: "Bukka",
-  role: "Full-Stack Developer",
+  role: "Aspiring Full-Stack Developer",
   tagline:
-    "Full-Stack Developer skilled in Python, JavaScript, React.js, FastAPI, and SQL. Experienced in building responsive web applications, REST APIs, role-based authentication, and relational databases.",
+    "Aspiring Full-Stack Developer passionate about building modern web applications using Python, React.js, JavaScript, Django, and SQL. Enthusiastic about learning new technologies, solving real-world problems, and transforming creative ideas into practical solutions.",
+  aboutText:
+    "I am a motivated and enthusiastic aspiring Software Developer with a strong interest in full-stack web development. I have knowledge of Python, JavaScript, React.js, Django, SQL, HTML, and CSS. I enjoy building projects, exploring new technologies, and improving my problem-solving skills. My goal is to grow as a developer and contribute to building innovative and user-friendly applications.",
   photo: "/profile.jpg",
   location: "Hyderabad, Telangana, India",
   phone: "+91 8790844169",
@@ -67,6 +69,7 @@ export const TECH_SKILLS = [
   { name: "Python", iconKey: "python", category: "Language & Backend" },
   { name: "JavaScript", iconKey: "javascript", category: "Language" },
   { name: "React.js", iconKey: "react", category: "Frontend" },
+  { name: "Django", iconKey: "django", category: "Backend" },
   { name: "FastAPI", iconKey: "fastapi", category: "Backend" },
   { name: "HTML5", iconKey: "html5", category: "Frontend" },
   { name: "CSS3", iconKey: "css3", category: "Frontend" },

@@ -25,16 +25,7 @@ export default function AboutTimeline() {
               </div>
             </div>
 
-            <p className="about-paragraph">
-              I am an Electronics and Communication Engineering graduate (2022–2026) passionate about
-              building reliable, user-friendly full-stack web applications. My core strengths span
-              Python, FastAPI, JavaScript, React.js, PostgreSQL, and clean RESTful architecture.
-            </p>
-            <p className="about-paragraph">
-              I completed Python Full-Stack Development training under NxtWave CCBP 4.0 Intensive
-              and earned the FutureSkills Prime / NASSCOM Gold Certificate (89%), strengthening my
-              problem-solving, API design, and deployment workflow skills.
-            </p>
+            <p className="about-paragraph">{PROFILE.aboutText}</p>
 
             <div className="training-highlight">
               <FiAward className="training-icon" aria-hidden="true" />
