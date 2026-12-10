@@ -20,14 +20,14 @@ export default function AnimatedBackground() {
     let rafId = 0;
 
     const createParticles = () => {
-      const count = width < 720 ? 16 : width < 1100 ? 24 : 34;
+      const count = width < 640 ? 20 : width < 1024 ? 32 : 46;
       particles = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.42,
-        vy: (Math.random() - 0.5) * 0.42,
-        radius: 1.4 + Math.random() * 1.6,
-        cyan: Math.random() > 0.45,
+        vx: (Math.random() - 0.5) * 0.6,
+        vy: (Math.random() - 0.5) * 0.6,
+        radius: 2 + Math.random() * 2,
+        primary: Math.random() > 0.3,
       }));
     };
 
@@ -45,7 +45,7 @@ export default function AnimatedBackground() {
 
     const draw = () => {
       ctx.clearRect(0, 0, width, height);
-      const maxDist = width < 720 ? 105 : 135;
+      const maxDist = width < 640 ? 120 : 165;
 
       for (let i = 0; i < particles.length; i += 1) {
         const p = particles[i];
@@ -55,12 +55,16 @@ export default function AnimatedBackground() {
         if (p.x < 0 || p.x > width) p.vx *= -1;
         if (p.y < 0 || p.y > height) p.vy *= -1;
 
+        ctx.save();
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-        ctx.fillStyle = p.cyan
-          ? "rgba(37, 99, 235, 0.34)"
-          : "rgba(30, 41, 59, 0.22)";
+        ctx.fillStyle = p.primary
+          ? "rgba(37, 99, 235, 0.58)"
+          : "rgba(30, 41, 59, 0.35)";
+        ctx.shadowBlur = p.primary ? 10 : 4;
+        ctx.shadowColor = "rgba(37, 99, 235, 0.55)";
         ctx.fill();
+        ctx.restore();
 
         for (let j = i + 1; j < particles.length; j += 1) {
           const q = particles[j];
@@ -69,12 +73,12 @@ export default function AnimatedBackground() {
           const dist = Math.hypot(dx, dy);
 
           if (dist < maxDist) {
-            const alpha = (1 - dist / maxDist) * 0.14;
+            const alpha = (1 - dist / maxDist) * 0.28;
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(q.x, q.y);
             ctx.strokeStyle = `rgba(37, 99, 235, ${alpha.toFixed(3)})`;
-            ctx.lineWidth = 1;
+            ctx.lineWidth = 1.1;
             ctx.stroke();
           }
         }
