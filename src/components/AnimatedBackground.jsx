@@ -58,8 +58,8 @@ export default function AnimatedBackground() {
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
         ctx.fillStyle = p.cyan
-          ? "rgba(14, 165, 233, 0.36)"
-          : "rgba(79, 70, 229, 0.28)";
+          ? "rgba(37, 99, 235, 0.34)"
+          : "rgba(30, 41, 59, 0.22)";
         ctx.fill();
 
         for (let j = i + 1; j < particles.length; j += 1) {
@@ -69,11 +69,11 @@ export default function AnimatedBackground() {
           const dist = Math.hypot(dx, dy);
 
           if (dist < maxDist) {
-            const alpha = (1 - dist / maxDist) * 0.16;
+            const alpha = (1 - dist / maxDist) * 0.14;
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(q.x, q.y);
-            ctx.strokeStyle = `rgba(14, 165, 233, ${alpha.toFixed(3)})`;
+            ctx.strokeStyle = `rgba(37, 99, 235, ${alpha.toFixed(3)})`;
             ctx.lineWidth = 1;
             ctx.stroke();
           }

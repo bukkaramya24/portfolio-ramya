@@ -1,13 +1,14 @@
 :root {
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --color-primary: #4f46e5;
-  --color-primary-dark: #4338ca;
-  --color-primary-soft: #eef2ff;
-  --color-accent: #0ea5e9;
-  --color-accent-soft: #e0f2fe;
-  --color-ink: #0f172a;
+  /* 3-Color Cohesive Palette: Deep Navy, Sapphire Blue, Soft Ice Mist */
+  --color-ink: #1e293b;
   --color-ink-secondary: #334155;
   --color-muted: #475569;
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  --color-primary-soft: #eff6ff;
+  --color-accent: #2563eb;
+  --color-accent-soft: #dbeafe;
   --color-bg: #f8fafc;
   --color-surface: #ffffff;
   --color-border: #e2e8f0;

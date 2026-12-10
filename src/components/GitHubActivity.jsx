@@ -5,8 +5,8 @@ import { FiCode, FiExternalLink, FiFolder, FiGitCommit, FiGithub, FiStar } from 
 import { PROFILE } from "../data/portfolioData";
 
 const CALENDAR_THEME = {
-  light: ["#e2e8f0", "#c7d2fe", "#818cf8", "#4f46e5", "#312e81"],
-  dark: ["#e2e8f0", "#c7d2fe", "#818cf8", "#4f46e5", "#312e81"],
+  light: ["#e2e8f0", "#bfdbfe", "#60a5fa", "#2563eb", "#1e3a8a"],
+  dark: ["#e2e8f0", "#bfdbfe", "#60a5fa", "#2563eb", "#1e3a8a"],
 };
 
 const LANGUAGE_COLORS = {
