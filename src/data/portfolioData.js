@@ -6,7 +6,7 @@ export const PROFILE = {
   tagline:
     "Aspiring Full-Stack Developer passionate about building modern web applications using Python, React.js, JavaScript, Django, and SQL. Enthusiastic about learning new technologies, solving real-world problems, and transforming creative ideas into practical solutions.",
   aboutText:
-    "I am a motivated and enthusiastic aspiring Software Developer with a strong interest in full-stack web development. I have knowledge of Python, JavaScript, React.js, Django, SQL, HTML, and CSS. I enjoy building projects, exploring new technologies, and improving my problem-solving skills. My goal is to grow as a developer and contribute to building innovative and user-friendly applications.",
+    "Aspiring Software Developer focused on full-stack web development using Python, JavaScript, React.js, Django, and SQL. I enjoy building practical projects, solving real-world problems, and crafting clean, user-friendly applications.",
   photo: "/profile.jpg",
   location: "Hyderabad, Telangana, India",
   phone: "+91 8790844169",
@@ -53,14 +53,6 @@ export const EDUCATION_TIMELINE = [
     stream: "Mathematics, Physics & Chemistry",
     institution: "Sri Chaitanya Junior Kalasala, Hyderabad",
     score: "Percentage: 93%",
-    current: false,
-  },
-  {
-    period: "2020",
-    degree: "SSC (10th Standard)",
-    stream: "Secondary School Certificate",
-    institution: "Sri Chaitanya High School, Hyderabad",
-    score: "CGPA: 10 / 10",
     current: false,
   },
 ];

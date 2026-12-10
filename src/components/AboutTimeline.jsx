@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { FiAward, FiBookOpen, FiBriefcase } from "react-icons/fi";
+import { FiBookOpen, FiBriefcase } from "react-icons/fi";
 import { EDUCATION_TIMELINE, PROFILE } from "../data/portfolioData";
 
 export default function AboutTimeline() {
@@ -15,7 +15,13 @@ export default function AboutTimeline() {
         </div>
 
         <div className="about-layout">
-          <div className="about-summary-card">
+          <motion.div
+            className="about-summary-card"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.25 }}
+            transition={{ duration: 0.5 }}
+          >
             <div className="about-card-head">
               <span className="icon-pill">
                 <FiBriefcase aria-hidden="true" />
@@ -26,16 +32,8 @@ export default function AboutTimeline() {
               </div>
             </div>
 
-            <p className="about-paragraph">{PROFILE.aboutText}</p>
-
-            <div className="training-highlight">
-              <FiAward className="training-icon" aria-hidden="true" />
-              <div>
-                <strong>NxtWave CCBP 4.0 Intensive — Gold Certified</strong>
-                <span>Python Full-Stack Development &amp; Problem Solving</span>
-              </div>
-            </div>
-          </div>
+            <p className="about-paragraph about-paragraph-compact">{PROFILE.aboutText}</p>
+          </motion.div>
 
           <div className="timeline-panel">
             <div className="timeline-header">

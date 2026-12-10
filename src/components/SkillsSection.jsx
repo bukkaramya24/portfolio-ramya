@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import {
   SiPython,
   SiJavascript,
@@ -45,11 +46,19 @@ function SkillGrid({ title, subtitle, items }) {
       </div>
 
       <div className="skills-grid">
-        {items.map((item) => {
+        {items.map((item, index) => {
           const entry = ICON_MAP[item.iconKey] || { Icon: FaDatabase, color: "#4F46E5" };
           const IconComponent = entry.Icon;
           return (
-            <div className="skill-tile" key={item.name}>
+            <motion.div
+              className="skill-tile"
+              key={item.name}
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ duration: 0.35, delay: index * 0.04 }}
+              whileHover={{ y: -4 }}
+            >
               <span
                 className="skill-logo-box"
                 style={{ "--skill-color": entry.color }}
@@ -61,7 +70,7 @@ function SkillGrid({ title, subtitle, items }) {
                 <strong className="skill-name">{item.name}</strong>
                 <span className="skill-category">{item.category}</span>
               </div>
-            </div>
+            </motion.div>
           );
         })}
       </div>

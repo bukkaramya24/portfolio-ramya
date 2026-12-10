@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { motion } from "framer-motion";
 import { FiChevronDown, FiChevronUp, FiExternalLink, FiGithub } from "react-icons/fi";
 import { PROJECTS } from "../data/portfolioData";
 import GitHubActivity from "./GitHubActivity";
@@ -23,7 +24,14 @@ export default function ProjectsSection() {
 
         <div className="projects-grid">
           {visibleProjects.map((project, index) => (
-            <article className="project-card" key={project.id}>
+            <motion.article
+              className="project-card"
+              key={project.id}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ duration: 0.4, delay: index * 0.08 }}
+            >
               <div className="project-cover-wrap">
                 <img
                   src={project.coverImage}
@@ -69,7 +77,7 @@ export default function ProjectsSection() {
                   </a>
                 </div>
               </div>
-            </article>
+            </motion.article>
           ))}
         </div>
 

@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { FiDownload, FiExternalLink, FiGithub, FiLinkedin } from "react-icons/fi";
 import { PROFILE, SOCIAL_LINKS } from "../data/portfolioData";
 
@@ -11,7 +12,12 @@ export default function Hero() {
       <div className="hero-bg-glow hero-bg-glow-2" aria-hidden="true" />
 
       <div className="container hero-grid">
-        <div className="hero-content">
+        <motion.div
+          className="hero-content"
+          initial={{ opacity: 0, y: 22 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
+        >
           <p className="hero-greeting">Hello, I am</p>
 
           <h1 className="hero-title">
@@ -70,17 +76,25 @@ export default function Hero() {
               Explore Projects →
             </a>
           </div>
-        </div>
+        </motion.div>
 
-        <div className="hero-photo-wrap">
-          <div className="hero-photo-frame">
-            <img
-              src={PROFILE.photo}
-              alt={`${PROFILE.name} — ${PROFILE.role}`}
-              className="hero-photo"
-            />
+        <motion.div
+          className="hero-photo-wrap"
+          initial={{ opacity: 0, scale: 0.92 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.65, delay: 0.1, ease: "easeOut" }}
+        >
+          <div className="hero-photo-orbit">
+            <div className="hero-photo-ring" aria-hidden="true" />
+            <div className="hero-photo-frame">
+              <img
+                src={PROFILE.photo}
+                alt={`${PROFILE.name} — ${PROFILE.role}`}
+                className="hero-photo"
+              />
+            </div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

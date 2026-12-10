@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { FiAward, FiExternalLink } from "react-icons/fi";
 import { CERTIFICATES } from "../data/portfolioData";
 
@@ -15,13 +16,17 @@ export default function CertificatesSection() {
         </div>
 
         <div className="certificates-grid">
-          {CERTIFICATES.map((cert) => (
-            <a
+          {CERTIFICATES.map((cert, index) => (
+            <motion.a
               key={cert.id}
               href={cert.fileUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="certificate-card"
+              initial={{ opacity: 0, y: 18 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.4, delay: index * 0.08 }}
             >
               <div className="certificate-top">
                 <span className="certificate-icon-box" aria-hidden="true">
@@ -41,7 +46,7 @@ export default function CertificatesSection() {
               <span className="certificate-cta">
                 View Certificate <FiExternalLink aria-hidden="true" />
               </span>
-            </a>
+            </motion.a>
           ))}
         </div>
       </div>
