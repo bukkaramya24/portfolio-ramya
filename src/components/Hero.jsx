@@ -12,11 +12,13 @@ export default function Hero() {
 
       <div className="container hero-grid">
         <div className="hero-content">
-          <span className="hero-badge">{PROFILE.role}</span>
+          <p className="hero-greeting">Hello, I am</p>
 
           <h1 className="hero-title">
             {PROFILE.firstName} <span>{PROFILE.lastName}</span>
           </h1>
+
+          <p className="hero-role-badge">{PROFILE.role}</p>
 
           <p className="hero-intro">{PROFILE.tagline}</p>
 

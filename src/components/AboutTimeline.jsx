@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { FiAward, FiBookOpen, FiBriefcase } from "react-icons/fi";
 import { EDUCATION_TIMELINE, PROFILE } from "../data/portfolioData";
 
@@ -45,10 +46,14 @@ export default function AboutTimeline() {
             </div>
 
             <ol className="timeline" aria-label="Education timeline, most recent first">
-              {EDUCATION_TIMELINE.map((edu) => (
-                <li
+              {EDUCATION_TIMELINE.map((edu, index) => (
+                <motion.li
                   key={`${edu.degree}-${edu.period}`}
                   className={`timeline-item ${edu.current ? "timeline-item-active" : ""}`}
+                  initial={{ opacity: 0, y: 18 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.25 }}
+                  transition={{ duration: 0.45, delay: index * 0.12 }}
                 >
                   <span className="timeline-dot" aria-hidden="true" />
                   <div className="timeline-card">
@@ -60,7 +65,7 @@ export default function AboutTimeline() {
                     <p className="timeline-stream">{edu.stream}</p>
                     <p className="timeline-institution">{edu.institution}</p>
                   </div>
-                </li>
+                </motion.li>
               ))}
             </ol>
           </div>

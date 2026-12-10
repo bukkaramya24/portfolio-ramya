@@ -2,7 +2,7 @@ export const PROFILE = {
   name: "Ramya Bukka",
   firstName: "Ramya",
   lastName: "Bukka",
-  role: "Aspiring Full-Stack Developer",
+  role: "Python Full-Stack Developer",
   tagline:
     "Aspiring Full-Stack Developer passionate about building modern web applications using Python, React.js, JavaScript, Django, and SQL. Enthusiastic about learning new technologies, solving real-world problems, and transforming creative ideas into practical solutions.",
   aboutText:

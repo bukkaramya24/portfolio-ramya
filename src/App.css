@@ -181,7 +181,16 @@
   min-width: 0;
 }
 
-.hero-badge {
+.hero-greeting {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.hero-badge,
+.hero-role-badge {
   display: inline-flex;
   align-items: center;
   padding: 6px 14px;
@@ -189,14 +198,17 @@
   background: var(--color-primary-soft);
   color: var(--color-primary);
   border: 1px solid #c7d2fe;
-  font-size: 0.82rem;
+  font-size: 0.86rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.hero-role-badge {
+  margin-top: 14px;
 }
 
 .hero-title {
-  margin-top: 16px;
+  margin-top: 0;
   font-size: clamp(2.5rem, 5vw, 4.1rem);
   font-weight: 800;
   line-height: 1.08;
@@ -458,6 +470,36 @@
   background: var(--color-primary);
   border-color: #ffffff;
   box-shadow: 0 0 0 3px #c7d2fe;
+  animation: timelinePulse 2.2s ease-in-out infinite;
+}
+
+@keyframes timelinePulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.28);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(14, 165, 233, 0.14);
+  }
+}
+
+.timeline-degree,
+.timeline-stream,
+.timeline-institution,
+.timeline-period,
+.timeline-score {
+  animation: eduTextReveal 0.65s ease both;
+}
+
+@keyframes eduTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .timeline-card {
