@@ -59,10 +59,12 @@ export default function AnimatedBackground() {
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
         ctx.fillStyle = p.primary
-          ? "rgba(37, 99, 235, 0.58)"
-          : "rgba(30, 41, 59, 0.35)";
-        ctx.shadowBlur = p.primary ? 10 : 4;
-        ctx.shadowColor = "rgba(37, 99, 235, 0.55)";
+          ? "rgba(37, 99, 235, 0.68)"
+          : "rgba(15, 23, 42, 0.45)";
+        ctx.shadowBlur = p.primary ? 12 : 6;
+        ctx.shadowColor = p.primary
+          ? "rgba(37, 99, 235, 0.65)"
+          : "rgba(15, 23, 42, 0.35)";
         ctx.fill();
         ctx.restore();
 
@@ -73,12 +75,12 @@ export default function AnimatedBackground() {
           const dist = Math.hypot(dx, dy);
 
           if (dist < maxDist) {
-            const alpha = (1 - dist / maxDist) * 0.28;
+            const alpha = (1 - dist / maxDist) * 0.34;
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(q.x, q.y);
-            ctx.strokeStyle = `rgba(37, 99, 235, ${alpha.toFixed(3)})`;
-            ctx.lineWidth = 1.1;
+            ctx.strokeStyle = `rgba(30, 58, 138, ${alpha.toFixed(3)})`;
+            ctx.lineWidth = 1.15;
             ctx.stroke();
           }
         }
