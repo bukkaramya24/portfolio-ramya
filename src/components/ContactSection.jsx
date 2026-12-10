@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { motion } from "framer-motion";
 import {
   FiCheckCircle,
   FiCode,
@@ -86,17 +87,29 @@ export default function ContactSection() {
   return (
     <section className="contact-section" id="contact">
       <div className="container">
-        <div className="section-header section-header-light">
+        <motion.div
+          className="section-header section-header-light"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.5 }}
+        >
           <span className="section-eyebrow section-eyebrow-light">GET IN TOUCH</span>
           <h2 className="section-title">Contact Me</h2>
           <p className="section-subtitle">
             Open to entry-level full-stack developer roles, internships, and collaborative
             software projects.
           </p>
-        </div>
+        </motion.div>
 
         <div className="contact-grid">
-          <div className="contact-info-card">
+          <motion.div
+            className="contact-info-card"
+            initial={{ opacity: 0, y: 22 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.5, delay: 0.08 }}
+          >
             <h3>Direct Contact</h3>
             <p className="contact-intro">
               Feel free to reach out by phone, email, or connect with me on LinkedIn and GitHub.
@@ -154,9 +167,17 @@ export default function ContactSection() {
                 })}
               </div>
             </div>
-          </div>
+          </motion.div>
 
-          <form className="contact-form" onSubmit={handleSubmit} noValidate>
+          <motion.form
+            className="contact-form"
+            onSubmit={handleSubmit}
+            noValidate
+            initial={{ opacity: 0, y: 22 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.5, delay: 0.16 }}
+          >
             <h3>Send a Message</h3>
 
             <div className="form-group">
@@ -199,15 +220,18 @@ export default function ContactSection() {
             </div>
 
             {status.text && (
-              <div
+              <motion.div
                 className={`form-status ${
                   status.type === "error" ? "form-status-error" : "form-status-success"
                 }`}
                 role="status"
+                initial={{ opacity: 0, scale: 0.94, y: 6 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                transition={{ duration: 0.3, ease: "easeOut" }}
               >
                 {status.type === "success" && <FiCheckCircle aria-hidden="true" />}
                 <span>{status.text}</span>
-              </div>
+              </motion.div>
             )}
 
             <button
@@ -218,7 +242,7 @@ export default function ContactSection() {
               <FiSend aria-hidden="true" />
               {status.type === "sending" ? "Sending..." : "Send Message"}
             </button>
-          </form>
+          </motion.form>
         </div>
       </div>
     </section>

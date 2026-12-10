@@ -12,23 +12,49 @@ export default function Hero() {
       <div className="hero-bg-glow hero-bg-glow-2" aria-hidden="true" />
 
       <div className="container hero-grid">
-        <motion.div
-          className="hero-content"
-          initial={{ opacity: 0, y: 22 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-        >
-          <p className="hero-greeting">Hello, I am</p>
+        <div className="hero-content">
+          <motion.p
+            className="hero-greeting"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, ease: "easeOut" }}
+          >
+            Hello, I am
+          </motion.p>
 
-          <h1 className="hero-title">
+          <motion.h1
+            className="hero-title"
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
+          >
             {PROFILE.firstName} <span>{PROFILE.lastName}</span>
-          </h1>
+          </motion.h1>
 
-          <p className="hero-role-badge">{PROFILE.role}</p>
+          <motion.p
+            className="hero-role-badge"
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, delay: 0.16, ease: "easeOut" }}
+          >
+            {PROFILE.role}
+          </motion.p>
 
-          <p className="hero-intro">{PROFILE.tagline}</p>
+          <motion.p
+            className="hero-intro"
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.24, ease: "easeOut" }}
+          >
+            {PROFILE.tagline}
+          </motion.p>
 
-          <div className="hero-actions">
+          <motion.div
+            className="hero-actions"
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, delay: 0.32, ease: "easeOut" }}
+          >
             <a
               href={PROFILE.resumeViewUrl}
               target="_blank"
@@ -47,9 +73,14 @@ export default function Hero() {
               <FiDownload aria-hidden="true" />
               Download Resume
             </a>
-          </div>
+          </motion.div>
 
-          <div className="hero-socials">
+          <motion.div
+            className="hero-socials"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, delay: 0.4, ease: "easeOut" }}
+          >
             {github && (
               <a
                 href={github.url}
@@ -75,16 +106,17 @@ export default function Hero() {
             <a href="#projects" className="hero-social-link hero-projects-jump">
               Explore Projects →
             </a>
-          </div>
-        </motion.div>
+          </motion.div>
+        </div>
 
         <motion.div
           className="hero-photo-wrap"
-          initial={{ opacity: 0, scale: 0.92 }}
+          initial={{ opacity: 0, scale: 0.86 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.65, delay: 0.1, ease: "easeOut" }}
+          transition={{ duration: 0.65, delay: 0.14, ease: "easeOut" }}
         >
           <div className="hero-photo-orbit">
+            <div className="hero-photo-pulse" aria-hidden="true" />
             <div className="hero-photo-ring" aria-hidden="true" />
             <div className="hero-photo-frame">
               <img

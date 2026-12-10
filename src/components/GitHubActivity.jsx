@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { motion } from "framer-motion";
 import { GitHubCalendar } from "react-github-calendar";
 import { FiCode, FiExternalLink, FiFolder, FiGitCommit, FiGithub, FiStar } from "react-icons/fi";
 import { PROFILE } from "../data/portfolioData";
@@ -101,7 +102,13 @@ export default function GitHubActivity() {
   }, [username]);
 
   return (
-    <div className="github-section">
+    <motion.div
+      className="github-section"
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.15 }}
+      transition={{ duration: 0.5, ease: "easeOut" }}
+    >
       <div className="github-section-head">
         <div>
           <h3>GitHub Stats &amp; Contributions</h3>
@@ -120,7 +127,13 @@ export default function GitHubActivity() {
       </div>
 
       <div className="github-grid">
-        <div className="github-stats-card">
+        <motion.div
+          className="github-stats-card"
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.45, delay: 0.08 }}
+        >
           <h4>GitHub Stats</h4>
 
           <div className="github-metrics">
@@ -183,9 +196,15 @@ export default function GitHubActivity() {
               ))}
             </div>
           </div>
-        </div>
+        </motion.div>
 
-        <div className="github-calendar-card">
+        <motion.div
+          className="github-calendar-card"
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.45, delay: 0.16 }}
+        >
           <h4>GitHub Contribution Calendar</h4>
           <div className="github-calendar-scroll">
             <GitHubCalendar
@@ -197,8 +216,8 @@ export default function GitHubActivity() {
               fontSize={12}
             />
           </div>
-        </div>
+        </motion.div>
       </div>
-    </div>
+    </motion.div>
   );
 }
