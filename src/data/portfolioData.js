@@ -14,8 +14,7 @@ export const PROFILE = {
   email: "bukkaramya24@gmail.com",
   emailHref: "mailto:bukkaramya24@gmail.com",
   githubUsername: "bukkaramya24",
-  // Replace RESUME_VIEW_URL with your public Google Drive share link once ready
-  resumeViewUrl: "/Ramya_Bukka_Resume.pdf",
+  resumeViewUrl: "https://drive.google.com/file/d/1u8d3lX6G6Z01a17UKdFrM38EfXwam1Vz/view?usp=sharing",
   resumeDownloadUrl: "/Ramya_Bukka_Resume.pdf",
   resumeDownloadName: "Ramya_Bukka_Resume.pdf",
 };
