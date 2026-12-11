@@ -28,9 +28,7 @@ export default function App() {
         </main>
         <footer className="footer">
           <div className="container footer-inner">
-            <p>
-              © {new Date().getFullYear()} {PROFILE.name}. Built with React &amp; Vite.
-            </p>
+            <p>© {new Date().getFullYear()} BUKKA RAMYA</p>
             <p className="footer-sub">{PROFILE.location}</p>
           </div>
         </footer>

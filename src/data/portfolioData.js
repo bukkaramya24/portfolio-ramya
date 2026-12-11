@@ -50,7 +50,6 @@ export const EDUCATION_TIMELINE = [
   {
     period: "2020 – 2022",
     degree: "Intermediate (MPC)",
-    stream: "Mathematics, Physics & Chemistry",
     institution: "Sri Chaitanya Junior Kalasala, Hyderabad",
     score: "Percentage: 93%",
     current: false,
@@ -155,7 +154,7 @@ export const CERTIFICATES = [
     issuer: "FutureSkills Prime & NASSCOM IT-ITeS SSC",
     date: "Oct 2026",
     score: "Score: 89% (Gold Category)",
-    fileUrl: "/certificates/ccbp-4-intensive-gold.pdf",
+    fileUrl: "https://drive.google.com/file/d/19DyDsfPeIryKEEm9eV7wTF4dBg4qzSHg/view?usp=sharing",
     badge: "GOLD",
   },
   {
@@ -164,7 +163,7 @@ export const CERTIFICATES = [
     issuer: "NPTEL Elite • IIT Roorkee",
     date: "Jan – Apr 2025",
     score: "Consolidated Score: 61%",
-    fileUrl: "/certificates/data-analytics.jpeg",
+    fileUrl: "https://drive.google.com/file/d/1XMiSgRrzihjhvW16yvxpJmOinr0CgATT/view?usp=sharing",
     badge: "ELITE",
   },
   {
@@ -173,7 +172,7 @@ export const CERTIFICATES = [
     issuer: "NPTEL • IIT Madras",
     date: "Jan – Apr 2025",
     score: "Consolidated Score: 52%",
-    fileUrl: "/certificates/machine-learning.jpeg",
+    fileUrl: "https://drive.google.com/file/d/1zTEMpYppmEJdLoUu2v0fmGI7tHDLjvHP/view?usp=sharing",
     badge: "NPTEL",
   },
   {
@@ -182,7 +181,7 @@ export const CERTIFICATES = [
     issuer: "NPTEL • IIT Kharagpur",
     date: "Jul – Oct 2024",
     score: "Consolidated Score: 57%",
-    fileUrl: "/certificates/cloud-computing.jpeg",
+    fileUrl: "https://drive.google.com/file/d/1gNhNCpQ8OWIN4OY9QoVseTVhiinQY-wg/view?usp=sharing",
     badge: "NPTEL",
   },
 ];

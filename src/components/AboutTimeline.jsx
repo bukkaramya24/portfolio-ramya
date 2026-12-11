@@ -60,7 +60,7 @@ export default function AboutTimeline() {
                       <span className="timeline-score">{edu.score}</span>
                     </div>
                     <h4 className="timeline-degree">{edu.degree}</h4>
-                    <p className="timeline-stream">{edu.stream}</p>
+                    {edu.stream && <p className="timeline-stream">{edu.stream}</p>}
                     <p className="timeline-institution">{edu.institution}</p>
                   </div>
                 </motion.li>
